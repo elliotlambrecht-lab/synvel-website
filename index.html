@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Synvel – AI for owner-led businesses</title>
-<meta name="claude:search" content="Draft one-page website for Synvel, a firm that builds and runs AI and data infrastructure for owner-led businesses in food, hospitality and distribution. Editorial layout with a full-bleed black-and-white kitchen photo, serif headlines, a row of three photos, alternating image and text blocks, an isometric line drawing, services list, case result, founders, FAQ and a call to book. Deep navy and electric blue on white.">
+<title>Synvel – AI for small and medium businesses</title>
+<meta name="claude:search" content="Draft one-page website for Synvel, a firm that builds and runs AI and data infrastructure for small and medium businesses. Editorial layout with a full-bleed black-and-white team photo, a grid of common owner questions, a client testimonial slot, serif headlines, a row of three photos, alternating image and text blocks, an isometric line drawing, services list, case result, founders, FAQ and a call to book. Deep navy and electric blue on white.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Synvel builds and runs the AI and data infrastructure owner-led businesses need, and is paid for the results: hours saved, margin gained.">
+<meta name="description" content="Synvel builds and runs the AI and data infrastructure small and medium businesses need, and is paid for the results: hours saved, margin gained.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
 <style>
@@ -28,8 +28,7 @@ h1{font-size:clamp(40px,6vw,76px);line-height:1.02}
 h2{font-size:clamp(32px,4vw,52px);line-height:1.05;margin-bottom:18px}
 h3{font-size:24px;line-height:1.15;margin-bottom:10px}
 p{margin:0}
-.label{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--blue);margin-bottom:14px}
-.label::before{content:"";width:10px;height:10px;border:1.5px solid var(--blue)}
+.label{display:block;font-size:13px;font-weight:600;color:var(--blue);margin-bottom:14px;padding-top:12px;border-top:2px solid var(--blue);width:max-content;max-width:100%}
 .muted{color:var(--grey)}
 .sub{color:var(--grey);max-width:60ch;font-size:17px}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none;font-size:15px}
@@ -75,7 +74,7 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 .stat small{display:block;font-family:Inter,sans-serif;font-size:17px;letter-spacing:0;color:var(--cyan);margin-top:12px;font-weight:500}
 .result h3{margin-top:28px}.result p,.result li{color:rgba(255,255,255,.78)}
 .result ul{padding-left:18px;margin:12px 0 0}
-.result .label{color:var(--cyan)}.result .label::before{border-color:var(--cyan)}
+.result .label{color:var(--cyan);border-color:var(--cyan)}
 .team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px}
 .person{border-top:1px solid var(--ink);padding-top:24px}
 .person .role{color:var(--blue);font-size:14px;font-weight:600;margin-bottom:12px}
@@ -95,6 +94,16 @@ footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,
 footer b{color:#fff;display:block;margin-bottom:10px;font-weight:600}
 footer a{display:block;text-decoration:none;margin-bottom:6px}footer a:hover{color:#fff}
 footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);padding-top:20px;font-size:13px}
+.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:44px;border-top:1px solid var(--ink)}
+.q{display:flex;flex-direction:column;gap:14px;padding:28px 28px 28px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.q:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
+.q h3{font-size:22px;margin:0}.q p{color:var(--grey);font-size:15px;flex:1}
+.q span{color:var(--blue);font-weight:600;font-size:14px}.q:hover h3{color:var(--blue)}
+.quote{display:grid;grid-template-columns:120px minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;max-width:960px}
+.avatar{width:120px;height:120px;border-radius:50%;background:var(--soft);border:1px dashed var(--grey);display:grid;place-items:center;text-align:center;font-size:12px;color:var(--grey);padding:12px}
+blockquote{margin:0;font-family:"Source Serif 4",serif;font-size:clamp(24px,2.6vw,34px);line-height:1.25}
+.who{margin-top:20px;font-size:15px}.who b{display:block}.who span{color:var(--grey)}
+@media(max-width:900px){.qs{grid-template-columns:minmax(0,1fr)}.q,.q:not(:nth-child(3n+1)){padding-left:0;border-left:0}.quote{grid-template-columns:minmax(0,1fr)}.avatar{width:88px;height:88px}}
 .todo{background:rgba(255,107,74,.18);box-shadow:inset 0 -2px 0 #ff6b4a;padding:0 3px}
 .draftbar{position:relative;z-index:6;background:#ff6b4a;color:#fff;font-size:13px;font-weight:600;padding:7px 16px;text-align:center;min-height:30px}
 @media(max-width:900px){.strip .in{grid-template-columns:repeat(3,minmax(0,1fr))}.strip b{grid-column:1/-1}.three,.team{grid-template-columns:minmax(0,1fr)}.three .ph{aspect-ratio:16/10}.alt,.result .in,.faq .in{grid-template-columns:minmax(0,1fr)}.alt.flip .media{order:0}.row{grid-template-columns:minmax(0,1fr);gap:6px}.row span{text-align:left}footer .in{grid-template-columns:minmax(0,1fr)}.result .media{aspect-ratio:16/10}}
@@ -106,21 +115,21 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);paddin
 <div class="draftbar">Draft. Text marked <u>like this</u> is a placeholder or needs sign-off.</div>
 <header><div class="in">
   <a class="logo" href="#top" aria-label="Synvel home"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2 24 8 13 14 2 8Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2 13l11 6 11-6M2 18l11 6 11-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Synvel</a>
-  <nav><a href="#approach">Approach</a><a href="#services">Services</a><a href="#result">Results</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#questions">Questions</a><a href="#approach">Approach</a><a href="#services">Services</a><a href="#result">Results</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
 <section class="hero">
-  <img src="https://images.unsplash.com/photo-1774758935123-7d3bb69df565?w=2000&q=70&auto=format" alt="">
+  <img src="https://images.unsplash.com/photo-1760346546771-a81d986459ff?w=2000&q=70&auto=format" alt="">
   <div class="in">
     <h1>Your tools, data and people, working as one.</h1>
-    <p>Synvel builds and runs the AI and data infrastructure owner-led businesses need. We connect the systems you already use, automate the reporting and planning that eat your week, and measure ourselves on time and margin saved.</p>
+    <p>Synvel builds and runs the AI and data infrastructure that small and medium businesses need. We connect the systems you already use, automate the reporting and planning that eat your week, and measure ourselves on time and margin saved.</p>
     <div class="ctas"><a class="btn" href="#contact">Book a 30-minute call</a><a class="btn ghost" href="#approach">How we work</a></div>
   </div>
 </section>
 
 <div class="strip"><div class="in">
-  <b>Built for owner-led businesses in the UK and Belgium</b><span>Food production</span><span>Bakeries and cafés</span><span>Hospitality</span><span>Distribution</span><span>Multi-site retail</span>
+  <b>For small and medium businesses in the UK and Belgium, in any sector</b><span>Finance</span><span>Operations</span><span>Sales</span><span>People</span><span>Supply chain</span>
 </div></div>
 
 <section class="band"><div class="in">
@@ -128,13 +137,20 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);paddin
   <h2>Practical AI, run for you.</h2>
   <p class="sub">You have outgrown running the business from your head and a few spreadsheets, but a full-time data or AI hire does not make sense yet.</p>
   <div class="three">
-    <figure><div class="ph"><img src="https://images.unsplash.com/photo-1738851848745-c2e45950ae06?w=900&q=70&auto=format" alt="Hands shaping a loaf of bread" loading="lazy"></div><figcaption><h3>Paid for outcomes, not hours</h3><p>We agree up front what should change, hours saved, cash freed, margin gained, and track it with you.</p></figcaption></figure>
-    <figure><div class="ph"><img src="https://images.unsplash.com/photo-1664382953403-fc1ac77073a0?w=900&q=70&auto=format" alt="Two people reviewing stock in a warehouse aisle" loading="lazy"></div><figcaption><h3>We use what you already have</h3><p>Your till, accounting, rota and stock systems stay. We connect them rather than asking you to switch software.</p></figcaption></figure>
-    <figure><div class="ph"><img src="https://images.unsplash.com/photo-1760346546771-a81d986459ff?w=900&q=70&auto=format" alt="Three people working around a table with laptops" loading="lazy"></div><figcaption><h3>We build it, then we run it</h3><p>No handover of a tool nobody maintains. We keep it working and improve it as the business changes.</p></figcaption></figure>
+    <figure><div class="ph"><img src="https://images.unsplash.com/photo-1642522029691-029b5a432954?w=900&q=70&auto=format" alt="Two people reviewing a document at a table" loading="lazy"></div><figcaption><h3>Paid for outcomes, not hours</h3><p>We agree up front what should change, hours saved, cash freed, margin gained, and track it with you.</p></figcaption></figure>
+    <figure><div class="ph"><img src="https://images.unsplash.com/photo-1664382953403-fc1ac77073a0?w=900&q=70&auto=format" alt="Two people reviewing stock in a warehouse aisle" loading="lazy"></div><figcaption><h3>We use what you already have</h3><p>Your accounting, sales, CRM, staffing and stock systems stay. We connect them rather than asking you to switch software.</p></figcaption></figure>
+    <figure><div class="ph"><img src="https://images.unsplash.com/photo-1586528116022-aeda1613c63d?w=900&q=70&auto=format" alt="People walking through a warehouse aisle" loading="lazy"></div><figcaption><h3>We build it, then we run it</h3><p>No handover of a tool nobody maintains. We keep it working and improve it as the business changes.</p></figcaption></figure>
   </div>
 </div></section>
 
-<section class="band" id="approach" style="padding-top:0"><div class="in">
+<section class="band" id="questions" style="background:var(--soft)"><div class="in">
+  <div class="label">Where to start</div>
+  <h2>The questions that keep owners up at night</h2>
+  <p class="sub">If any of these sound familiar, that is usually where we start. Pick one and ask us.</p>
+  <div class="qs" id="qs"></div>
+</div></section>
+
+<section class="band" id="approach"><div class="in">
   <div class="label">Approach</div>
   <h2>Three steps. Stop after any of them.</h2>
   <div class="alt">
@@ -143,7 +159,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);paddin
     <ul class="meta"><li>Walk-through of how the week really runs</li><li>Read-only access to your key systems</li><li>Short list of changes, ranked by payback</li></ul></div>
   </div>
   <div class="alt flip">
-    <div class="media"><img src="https://images.unsplash.com/photo-1745667142184-92683499211a?w=1200&q=70&auto=format" alt="A clipboard of prices on a café counter" loading="lazy"></div>
+    <div class="media"><img src="https://images.unsplash.com/photo-1664382953403-fc1ac77073a0?w=1200&q=70&auto=format" alt="Two people reviewing stock levels in a warehouse" loading="lazy"></div>
     <div><div class="label">Step 2 · Weeks, not months</div><h3>Pilot, straight to an output</h3><p class="muted">We take one of those changes and build it into something your team uses from week one, such as a weekly P&amp;L that builds itself or a cash-flow forecast you can act on.</p>
     <ul class="meta"><li>One clear output, live with your data</li><li>Result measured against today</li><li>Decide the next step with real numbers</li></ul></div>
   </div>
@@ -170,14 +186,22 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);paddin
 </div></section>
 
 <section class="band result" id="result"><div class="in">
-  <div class="media"><img src="https://images.unsplash.com/photo-1586528116022-aeda1613c63d?w=1200&q=70&auto=format" alt="Workers in a warehouse aisle" loading="lazy"></div>
+  <div class="media"><img src="https://images.unsplash.com/photo-1738851848745-c2e45950ae06?w=1200&q=70&auto=format" alt="Hands shaping a loaf of bread" loading="lazy"></div>
   <div>
-    <div class="label">Case study · bakery and café group, London</div>
+    <div class="label">Case study · Signorelli, bakery and café group, London</div>
     <div class="stat">~15%<small>lower labour cost in the first month</small></div>
     <h3>From spreadsheets to one view of the business</h3>
     <p>A growing bakery group was running finance, rotas and production planning on spreadsheets and instinct. We connected their systems and automated the work around them.</p>
     <ul><li>Automated financial reporting and cash-flow planning</li><li>Dashboards for store profitability, operations and production</li><li>Staff rotas matched to demand</li></ul>
-    <p style="margin-top:18px"><span class="todo">Client quote and name, once agreed with the client.</span></p>
+  </div>
+</div></section>
+
+<section class="band" id="testimonial"><div class="in">
+  <div class="label">Client view</div>
+  <div class="quote">
+    <div class="avatar todo">Photo, with her consent</div>
+    <div><blockquote><span class="todo">“Testimonial from Signorelli goes here: one or two sentences on what changed for the business.”</span></blockquote>
+    <div class="who"><b class="todo">Name</b><span><span class="todo">Role</span>, Signorelli</span></div></div>
   </div>
 </div></section>
 
@@ -211,7 +235,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);paddin
 </main>
 
 <footer><div class="in">
-  <div><b>Synvel</b>AI and data infrastructure for owner-led businesses. London and Belgium.</div>
+  <div><b>Synvel</b>AI and data infrastructure for small and medium businesses. London and Belgium.</div>
   <div><b>Site</b><a href="#approach">Approach</a><a href="#services">Services</a><a href="#result">Results</a><a href="#team">Team</a></div>
   <div><b>Contact</b><a href="mailto:elliot@synvel.co.uk">elliot@synvel.co.uk</a><a href="#top" class="todo">LinkedIn</a><a href="#top" class="todo">Privacy notice</a></div>
   <div class="legal">© 2026 Synvel Ltd · Registered in England and Wales · Company no. <span class="todo">to follow</span> · Registered office: <span class="todo">to follow</span> · Photos: Unsplash</div>
@@ -222,11 +246,20 @@ footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);paddin
 const svc=[
   ["Reporting that builds itself","Weekly and month-end numbers pulled from your systems automatically, no copy-paste.","Pilot"],
   ["Cash-flow planning","A rolling forecast that updates with real sales and costs, so there are fewer surprises.","Pilot"],
-  ["Profit by site, product or customer","See which parts of the business actually make money.","Pilot"],
-  ["Rotas matched to demand","Staffing planned from expected trade, not habit.","Pilot"],
-  ["Production and ordering","Make and buy closer to what sells, with less waste.","Pilot or ongoing"],
+  ["Profit by product, customer or site","See which parts of the business actually make money.","Pilot"],
+  ["Staffing matched to demand","Rotas and shifts planned from expected activity, not habit.","Pilot"],
+  ["Stock, purchasing and waste","Buy and make closer to what actually sells.","Pilot or ongoing"],
   ["An assistant on your own data","Ask questions in plain English and get answers from your numbers and documents.","Ongoing"]
 ];
+const qs=[
+  ["Where can AI take cost out of my business?","Find the work that eats hours every week and hand it to systems that do it reliably, without cutting corners on service."],
+  ["What is actually making me money, and what is quietly costing me?","Profit by product, customer and site, so you can see where to push and where to stop."],
+  ["Will I have enough cash in three months?","A rolling cash-flow forecast built from your real numbers, not a spreadsheet updated once a quarter."],
+  ["Why does month-end still take days?","Reporting that builds itself, so you get the numbers in hours and spend the time on decisions."],
+  ["Where am I leaving margin on the table?","Pricing, purchasing, staffing and waste, checked against what the data says."],
+  ["What could my team stop doing by hand?","Admin, data entry and chasing, handled by tools that plug into the systems you already use."]
+];
+document.getElementById('qs').innerHTML=qs.map(([h,p])=>`<a class="q" href="mailto:elliot@synvel.co.uk?subject=${encodeURIComponent(h)}"><h3>${h}</h3><p>${p}</p><span>Ask us about this →</span></a>`).join('');
 document.getElementById('svc').innerHTML=svc.map(([h,p,t])=>`<div class="row"><h3>${h}</h3><p>${p}</p><span>${t}</span></div>`).join('');
 }
 </script>
