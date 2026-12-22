@@ -2,7 +2,7 @@
 
 > Synvel creates the AI brain of small and medium-sized businesses. We connect the systems a business already uses, automate manual admin and reporting end to end, and give teams forecasts, an AI assistant and dashboards that work from their own live data, with the source behind every number.
 
-Synvel Ltd is a company registered in England and Wales (company number 17647294). Website: https://www.synvel.co.uk. Contact: elliot@synvel.co.uk.
+Synvel Ltd is a company registered in England and Wales (company number 17647294). Website: https://www.synvel.co.uk. Contact: https://www.synvel.co.uk/#contact.
 
 ## What Synvel does
 
@@ -19,9 +19,9 @@ Small and medium-sized businesses whose numbers live in several systems and spre
 ## How it works
 
 1. Intro and discovery (weeks 1-2): sessions with key staff and a technical review of current systems, 5 to 10 hours of the client team's time.
-2. Pilot (weeks 3-6): a first automated workflow running on the client's real data.
+2. Pilot (weeks 3-6): by week 4 to 6 a workflow is running on the client's real data.
 3. Build (weeks 7-15): the remaining systems connected, with models, agents and workflows, into one AI brain.
-4. Upgrade and maintain (ongoing): Synvel monitors, fixes and extends the system.
+4. Upgrade and maintain (ongoing): upgrades to the latest technical innovations, new integrations when inputs change, adjusted output formats, and extensions as the business changes.
 
 Fees are fixed for discovery and the pilot, then a monthly fee partly tied to the outcomes delivered. Clients own their data and everything built on it.
 
@@ -36,4 +36,4 @@ A team of former consultants, engineers and investment professionals. Experience
 ## Links
 
 - [Home page](https://www.synvel.co.uk/): full overview, interactive demo and FAQ
-- [Get a free review of your numbers](mailto:elliot@synvel.co.uk?subject=Free%20review%20of%20our%20numbers)
+- [Contact](https://www.synvel.co.uk/#contact)
