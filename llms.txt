@@ -27,11 +27,11 @@ Fees are fixed for discovery and the pilot, then a monthly fee partly tied to th
 
 ## Client example
 
-Signorelli (https://www.signorelli.co.uk/), a bakery and café group with several stores and in-house production: Synvel created the AI layer across its systems, automated financial reporting and cash-flow planning, introduced demand-based rotas, and brought store profitability, operations and production into one place.
+Signorelli (https://www.signorelli.co.uk/), a bakery and café group with several stores and in-house production: Synvel created the AI layer of its systems in two months and identified ways to triple profit over the next three years, mainly through rota optimisation, stock and waste control, and production forecasting. It automated financial reporting and cash-flow planning, introduced demand-based rotas, and brought store profitability, operations and production into one place.
 
 ## About us
 
-A team of former consultants, engineers and investment professionals. Experience across the team and its technical partners includes McKinsey & Company, QuantumBlack (McKinsey's AI arm), Bain & Company, CVC Capital Partners, Airwallex, Checkout.com and ElevenLabs.
+A team of former consultants, engineers and investment professionals. Experience across the team and its technical partners includes McKinsey & Company, QuantumBlack (McKinsey's AI arm), Bain & Company, CVC Capital Partners, Airwallex, Checkout.com, ElevenLabs and Gopuff.
 
 ## Links
 
