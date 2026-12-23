@@ -29,9 +29,16 @@ Fees are fixed for discovery and the pilot, then a monthly fee partly tied to th
 
 Signorelli (https://www.signorelli.co.uk/), a bakery and café group with several stores and in-house production: Synvel created the AI layer of its systems in two months and identified ways to triple profit over the next three years, mainly through rota optimisation, stock and waste control, and production forecasting. It automated financial reporting and cash-flow planning, introduced demand-based rotas, and brought store profitability, operations and production into one place.
 
-## Founder and experts
+## Our team
 
-Synvel was founded by Elliot Lambrecht, who leads its projects. He is a former consultant at Bain & Company, worked in operations and with customers in high-growth tech companies (Gopuff, Persefoni), and in investment at CVC Capital Partners. The founder and the technical experts Synvel works with have built their experience at McKinsey & Company, QuantumBlack (McKinsey's AI arm), Bain & Company, CVC Capital Partners, Gopuff, Airwallex, Checkout.com and ElevenLabs. A technical advisory board is being set up and is planned for the second half of 2027.
+Synvel was founded by Elliot Lambrecht, who leads each project from the first conversation to the running system. He is a former consultant at Bain & Company, worked in operations and with customers in high-growth tech companies (Gopuff, Persefoni), and in investment at CVC Capital Partners.
+
+He works with senior technical experts in AI, data and product:
+
+- AI systems: designs and implements AI systems for large private companies. Formerly at McKinsey and QuantumBlack.
+- Product and engineering: has led product and engineering systems at ElevenLabs, Checkout.com and Airwallex.
+
+Clients meet the technical expert matched to their project on a call before they sign.
 
 ## Links
 
