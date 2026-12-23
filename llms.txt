@@ -33,10 +33,11 @@ Signorelli (https://www.signorelli.co.uk/), a bakery and café group with severa
 
 Synvel was founded by Elliot Lambrecht, who leads each project from the first conversation to the running system. He is a former consultant at Bain & Company, worked in operations and with customers in high-growth tech companies (Gopuff, Persefoni), and in investment at CVC Capital Partners.
 
-He works with senior technical experts in AI, data and product:
+He works with three senior technical experts in AI, data and product:
 
 - AI systems: designs and implements AI systems for large private companies. Formerly at McKinsey and QuantumBlack.
 - Product and engineering: has led product and engineering systems at ElevenLabs, Checkout.com and Airwallex.
+- AI founder: built his own AI company and sold it to a top 3 gaming company.
 
 Clients meet the technical expert matched to their project on a call before they sign.
 
